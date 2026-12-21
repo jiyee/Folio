@@ -15492,6 +15492,470 @@
           }
         }
       }
+    },
+    "" : {},
+    "%@ · %@" : {},
+    "%lld pt" : {},
+    "%lld 篇有 PDF · %lld 篇已翻译" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld with PDF · %lld translated"
+          }
+        }
+      }
+    },
+    "A" : {},
+    "Adapter-E 插在 Transformer 块之间，回头看实现细节。\n第二行：对比 SAM-Med2D。\n第三行：消融实验在表 3。\n第四行：代码在 GitHub。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adapter-E sits between Transformer blocks; check the implementation later.\nSecond line: compare with SAM-Med2D.\nThird line: ablation study in Table 3.\nFourth line: code on GitHub."
+          }
+        }
+      }
+    },
+    "English" : {},
+    "Folio %@" : {},
+    "Folio %@ 可供更新，点按查看更新内容" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folio %@ is available. Click to see what's new."
+          }
+        }
+      }
+    },
+    "SecretKey" : {},
+    "·" : {},
+    "中科院%lld区" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CAS Zone %lld"
+          }
+        }
+      }
+    },
+    "共同标签" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shared Tags"
+          }
+        }
+      }
+    },
+    "单击条目选择，按 Esc 退出" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click items to select · Esc to leave"
+          }
+        }
+      }
+    },
+    "双击在标签页中打开笔记" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Double-click to open the note in a tab"
+          }
+        }
+      }
+    },
+    "取消选择" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deselect All"
+          }
+        }
+      }
+    },
+    "合并所有窗口" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merge All Windows"
+          }
+        }
+      }
+    },
+    "同一服务同时翻译" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papers per service at once"
+          }
+        }
+      }
+    },
+    "同时翻译总数" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papers at once in total"
+          }
+        }
+      }
+    },
+    "在标签页中打开" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open in Tab"
+          }
+        }
+      }
+    },
+    "在标签页中打开笔记" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Note in Tab"
+          }
+        }
+      }
+    },
+    "在页面范围之外，看不到；右键可删除" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Outside the page range and not shown; right-click to remove"
+          }
+        }
+      }
+    },
+    "多选" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select Multiple"
+          }
+        }
+      }
+    },
+    "多选模式：点按条目即可选中或取消，再在右侧批量处理（Esc 退出）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multiple selection: click items to select or deselect, then process them in bulk in the inspector on the right (Esc to leave)"
+          }
+        }
+      }
+    },
+    "将标签页移到新窗口" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move Tab to New Window"
+          }
+        }
+      }
+    },
+    "已选中" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selected"
+          }
+        }
+      }
+    },
+    "已选择 %lld 篇文献" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld paper selected"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld papers selected"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "放回文献库窗口的标签页" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move the tab back to the library window"
+          }
+        }
+      }
+    },
+    "放回标签页" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back to Tabs"
+          }
+        }
+      }
+    },
+    "斜体（⌘I）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Italic (⌘I)"
+          }
+        }
+      }
+    },
+    "新建 Markdown 文档" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New Markdown Document"
+          }
+        }
+      }
+    },
+    "新建 Markdown 附件" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New Markdown Attachment"
+          }
+        }
+      }
+    },
+    "新版本可用" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New version available"
+          }
+        }
+      }
+    },
+    "无法保存 Markdown 文件" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't Save Markdown File"
+          }
+        }
+      }
+    },
+    "无法新建 Markdown 文件" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't Create Markdown File"
+          }
+        }
+      }
+    },
+    "无法重命名文件" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't Rename File"
+          }
+        }
+      }
+    },
+    "显示 Markdown 文档工具栏" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Markdown Document Toolbar"
+          }
+        }
+      }
+    },
+    "未选中" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not selected"
+          }
+        }
+      }
+    },
+    "没有自动翻译新论文：%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New papers weren't translated automatically: %@"
+          }
+        }
+      }
+    },
+    "移回文献库窗口" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move Back to Library Window"
+          }
+        }
+      }
+    },
+    "笔记 · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Note · %@"
+          }
+        }
+      }
+    },
+    "笔记与文档" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notes and Documents"
+          }
+        }
+      }
+    },
+    "第 %lld 页" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page %lld"
+          }
+        }
+      }
+    },
+    "等待翻译（%@ 已有 %lld 篇在翻译）" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Waiting to translate (%@ is translating %lld paper)"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Waiting to translate (%@ is translating %lld papers)"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "网络不可用，稍后自动重试" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The network is unavailable; Folio will automatically retry later"
+          }
+        }
+      }
+    },
+    "翻译全文（%lld 篇）…" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Translate %lld Paper…"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Translate %lld Papers…"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "自动翻译新添加的论文" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate new papers automatically"
+          }
+        }
+      }
+    },
+    "行内代码" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inline Code"
+          }
+        }
+      }
+    },
+    "选择要编辑的笔记或文档" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a note or document to edit"
+          }
+        }
+      }
+    },
+    "重启" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
